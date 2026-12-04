@@ -12,7 +12,7 @@ export default function Auth() {
   const navigate = useNavigate();
 
   const handleSubmit = (e) => {
-    e.preventDefault();
+    e.preventDefault(); 
     setError('');
 
     if(isLogin) {
